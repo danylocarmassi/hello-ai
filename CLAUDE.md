@@ -45,6 +45,10 @@ ROT 8.2 è appena uscita: molte sub-mod sono state fatte per ROT 8.0/8.1 (Banner
 ## Metodo di lavoro
 Partire da un nucleo piccolo (ROT + librerie + una mod politica + combattimento), testare 2-3 ore, poi aggiungere una mod alla volta. Fare backup dei salvataggi prima di ogni aggiunta.
 
+## Stato dei lavori
+- 3/12/2026 sera: comprata la Seafarer Edition (Bannerlord + War Sails, 64 €). Download di Bannerlord (ramo v1.4.8) e di ROT 8.1.2 lasciati andare di notte. Cartella download: D:\Bannerlord-Mod\Download (o altra lettera SSD).
+- Prossimo passo: 1.4 della guida (verificare "v1.4.8" in basso nel launcher e War Sails tra i moduli), poi Passo 2 (librerie + ROT).
+
 ## Configurazione dell'utente
 - Comprerà il DLC War Sails. Store: Steam. Scheda video: RTX 4080 Super. Processore: Intel i9-14900K. Installazione su SSD.
 - SCELTA CONFERMATA: ROT 8.1.2 su Bannerlord 1.4.8 (ramo "v1.4.8" in Proprietà > Beta di Steam). Passare a 8.2 solo più avanti, con nuova campagna, quando le sub-mod saranno aggiornate.
