@@ -10,7 +10,7 @@ Installare Mount & Blade II: Bannerlord con la mod Realm of Thrones (ROT) nella 
 2. Trama e successione sensate: eredità secondo le leggi di Westeros, faide, conseguenze. Deve sembrare di stare nella saga.
 3. Realismo e spettacolo: grafica, audio e combattimento devono far sembrare Bannerlord un altro gioco.
 4. Non noioso: varietà di cose da fare anche a metà partita, non solo guerra continua.
-Proposta di massima per pilastro in `piano-mod.md`. **Lista definitiva verificata su Nexus e guida passo per passo in `guida-installazione.md`** (fonte principale da qui in avanti).
+Proposta di massima per pilastro in `piano-mod.md`. **Lista definitiva verificata su Nexus e guida passo per passo in `guida-installazione.md`** (fonte principale da qui in avanti). Riepilogo di cosa cambia nel gioco in `cosa-aspettarsi.md`.
 
 ## Fatti verificati (3 dicembre 2026, da ModDB)
 - Ultima versione: **ROT 8.2**, uscita il 30/11/2026, 13,43 GB, per **Bannerlord 1.5.7 + DLC War Sails**. Novità: metalupi, 4 missioni (fuga di Tyrion), assedi/arene Meereen, Pyke, Torri Gemelle, truppe Beesbury, Swann, Ashford, Corbray.
