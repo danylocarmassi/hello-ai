@@ -48,4 +48,5 @@ Partire da un nucleo piccolo (ROT + librerie + una mod politica + combattimento)
 ## Configurazione dell'utente
 - Comprerà il DLC War Sails. Store: Steam. Scheda video: RTX 4080 Super. Processore: Intel i9-14900K. Installazione su SSD.
 - SCELTA CONFERMATA: ROT 8.1.2 su Bannerlord 1.4.8 (ramo normale di Steam, nessuna beta). Passare a 8.2 solo più avanti, con nuova campagna, quando le sub-mod saranno aggiornate.
+- Stile di gioco scelto: personaggio da zero (ROT Start), con ROT Dragon Hatching installata per poter arrivare ai draghi più avanti nella partita. La tana richiede una CITTÀ della propria casata.
 - i9-14900K: consigliato aggiornare il BIOS della scheda madre (microcodice Intel 0x12B o successivo) per evitare l'instabilità nota dei 13ª/14ª gen, che causa crash scambiabili per crash delle mod.
