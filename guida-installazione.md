@@ -5,7 +5,7 @@ Link Nexus: `https://www.nexusmods.com/mountandblade2bannerlord/mods/<ID>?tab=fi
 
 ## Fase 0 — Preparazione
 1. Aggiornare il BIOS (microcodice Intel 0x12B o successivo) per il 14900K.
-2. Steam: installare Bannerlord su SSD, Proprietà → Beta = **Nessuna** (versione 1.4.8). Disattivare gli aggiornamenti automatici di Bannerlord (Proprietà → Aggiornamenti → "Aggiorna solo all'avvio"), così un aggiornamento non rompe le mod.
+2. Steam: installare Bannerlord su SSD, poi Proprietà → Beta → scegliere **"v1.4.8"**. ATTENZIONE: dall'11/11/2026 la versione normale di Steam è la 1.5.7, che NON va bene per ROT 8.1.2. Controllare in basso nel launcher che la versione sia v1.4.8. Disattivare gli aggiornamenti automatici di Bannerlord (Proprietà → Aggiornamenti → "Aggiorna solo all'avvio"), così un aggiornamento non rompe le mod.
 3. Installare War Sails e avviare il gioco una volta senza mod.
 4. Account Nexus gratuito. Installazione manuale: estrarre con 7-Zip in `...\Mount & Blade II Bannerlord\Modules\`. Alla fine sbloccare le dll (PowerShell nella cartella Modules): `Get-ChildItem -Recurse *.dll | Unblock-File`
 
@@ -85,7 +85,7 @@ Obiettivo: massimo realismo. Ogni punto va provato PRIMA di iniziare la campagna
 **Successione ed eredi (priorità)**
 - [ ] Con A Life of Ice and Fire, quando muore il personaggio del giocatore, la scelta dell'erede segue le leggi di Westeros (primogenito legittimo, bastardi esclusi)? Oppure resta la scelta libera tra gli adulti del gioco base?
 - [ ] Se l'erede legittimo è MINORENNE: la partita continua (con un reggente) o finisce come nel gioco base? Nel gioco base finisce se in famiglia non c'è nessun adulto.
-- [ ] Se finisce: valutare la mod che aggiunge la reggenza giocabile (in verifica: Bellum Civile + patch per ROT, oppure Chancellery).
+- [ ] Se finisce: nessuna mod la risolve in modo sicuro su 1.4.8 + ROT 8.1.2 (Bellum Civile ha la reggenza giocabile ma non ha un ponte per ROT su 1.4.8; Chancellery non vale per il giocatore). Ripiego: tenere sempre un adulto di sangue nel clan e passare al figlio a 18 anni con Player Switcher. Rivalutare Bellum Civile + Bellum ROT Fixes al passaggio a ROT 8.2.
 - [ ] Come provarlo senza aspettare anni: in una partita di prova, fare un figlio e poi far morire il personaggio. Ad esempio in battaglia con la morte attiva, oppure con la console dei comandi se disponibile. Usare un salvataggio usa e getta.
 
 **Famiglia**

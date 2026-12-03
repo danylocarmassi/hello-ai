@@ -17,7 +17,7 @@ Proposta di massima per pilastro in `piano-mod.md`. **Lista definitiva verificat
 - Versione precedente: ROT 8.1.2 per Bannerlord 1.4.8 + War Sails.
 - Senza War Sails: ROT 7.1 per Bannerlord 1.3.15 (versione finale senza DLC).
 - Su ModDB sono ancora scaricabili tutte le versioni, compresa ROT 8.1.2 (24/08/2026).
-- Su Steam la versione NORMALE di Bannerlord è la 1.4.8; la 1.5.x (ora 1.5.7) è un ramo BETA (Proprietà > Beta). Quindi ROT 8.2 richiede la beta, ROT 8.1.2 gira sulla versione normale.
+- CORRETTO il 3/12/2026 (verificato su SteamDB): dall'11/11/2026 la versione NORMALE (public) di Steam è la **1.5.7**. La 1.4.8 resta disponibile come ramo **"v1.4.8"** in Proprietà > Beta. Per ROT 8.1.2 bisogna quindi SELEZIONARE quel ramo. Un'informazione precedente (1.4.8 = versione normale) era sbagliata, perché basata su pagine anteriori all'11/11.
 - A Life of Ice and Fire (Nexus 12373): unica versione v1.0.0 del 29/07/2026, per Bannerlord 1.4.X e ROT 8.X. Consiglia anche: And Now My Watch Begins, Historical Gender Inequality (donne non guidano eserciti, come nei libri), Consequences of Crime, AI Influence. Forse incompatibile con "Realm of Thrones Expanded" e "Family Expanded". Va caricata sotto ROT. Gestisce anche gli eventi scriptati di ROT (morte di Tywin, Matrimonio Viola, ritorno degli Stark dopo la Battaglia dei Bastardi). Consiglia una nuova campagna.
 - Esistono sub-mod "World State" (Conquista di Aegon, Ribellione di Robert, Danza dei Draghi): richiedono War Sails e una nuova campagna.
 
@@ -47,6 +47,7 @@ Partire da un nucleo piccolo (ROT + librerie + una mod politica + combattimento)
 
 ## Configurazione dell'utente
 - Comprerà il DLC War Sails. Store: Steam. Scheda video: RTX 4080 Super. Processore: Intel i9-14900K. Installazione su SSD.
-- SCELTA CONFERMATA: ROT 8.1.2 su Bannerlord 1.4.8 (ramo normale di Steam, nessuna beta). Passare a 8.2 solo più avanti, con nuova campagna, quando le sub-mod saranno aggiornate.
+- SCELTA CONFERMATA: ROT 8.1.2 su Bannerlord 1.4.8 (ramo "v1.4.8" in Proprietà > Beta di Steam). Passare a 8.2 solo più avanti, con nuova campagna, quando le sub-mod saranno aggiornate.
 - Stile di gioco scelto: personaggio da zero (ROT Start), con ROT Dragon Hatching installata per poter arrivare ai draghi più avanti nella partita. La tana richiede una CITTÀ della propria casata.
+- Realismo massimo richiesto anche sulla successione: vuole poter continuare con un erede MINORENNE. Stato (3/12/2026): nel gioco base senza adulti in famiglia la partita finisce. A Life of Ice and Fire ha la reggenza per i bambini ma non dice se vale per il giocatore: da verificare in prova. Bellum Civile (10609, file 1.4.12 per 1.4.8) ha la reggenza giocabile per il giocatore, ma su 1.4.8 non ha un ponte per ROT funzionante (Bellum ROT Fixes 14499 esiste solo per 1.5.7 / ROT 8.2) e chiude con la pace le guerre di trama di ROT: NON usarla ora. Chancellery (14738) non risolve il caso del giocatore. Ripiego: tenere sempre un adulto di sangue nel clan (moglie, fratello) e passare al figlio a 18 anni con Player Switcher. Al passaggio a ROT 8.2 valutare Bellum Civile + Bellum ROT Fixes (reggenti per matrimonio, maggiore età impostabile a 16).
 - i9-14900K: consigliato aggiornare il BIOS della scheda madre (microcodice Intel 0x12B o successivo) per evitare l'instabilità nota dei 13ª/14ª gen, che causa crash scambiabili per crash delle mod.
