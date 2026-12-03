@@ -16,6 +16,9 @@ Proposta di massima per pilastro in `piano-mod.md`.
 - Ultima versione: **ROT 8.2**, uscita il 30/11/2026, 13,43 GB, per **Bannerlord 1.5.7 + DLC War Sails**. Novità: metalupi, 4 missioni (fuga di Tyrion), assedi/arene Meereen, Pyke, Torri Gemelle, truppe Beesbury, Swann, Ashford, Corbray.
 - Versione precedente: ROT 8.1.2 per Bannerlord 1.4.8 + War Sails.
 - Senza War Sails: ROT 7.1 per Bannerlord 1.3.15 (versione finale senza DLC).
+- Su ModDB sono ancora scaricabili tutte le versioni, compresa ROT 8.1.2 (24/08/2026).
+- Su Steam la versione NORMALE di Bannerlord è la 1.4.8; la 1.5.x (ora 1.5.7) è un ramo BETA (Proprietà > Beta). Quindi ROT 8.2 richiede la beta, ROT 8.1.2 gira sulla versione normale.
+- A Life of Ice and Fire (Nexus 12373): unica versione v1.0.0 del 29/07/2026, per Bannerlord 1.4.X e ROT 8.X. Consiglia anche: And Now My Watch Begins, Historical Gender Inequality (donne non guidano eserciti, come nei libri), Consequences of Crime, AI Influence. Forse incompatibile con "Realm of Thrones Expanded" e "Family Expanded". Va caricata sotto ROT. Gestisce anche gli eventi scriptati di ROT (morte di Tywin, Matrimonio Viola, ritorno degli Stark dopo la Battaglia dei Bastardi). Consiglia una nuova campagna.
 - Esistono sub-mod "World State" (Conquista di Aegon, Ribellione di Robert, Danza dei Draghi): richiedono War Sails e una nuova campagna.
 
 ## Problema principale
@@ -42,7 +45,9 @@ ROT 8.2 è appena uscita: molte sub-mod sono state fatte per ROT 8.0/8.1 (Banner
 ## Metodo di lavoro
 Partire da un nucleo piccolo (ROT + librerie + una mod politica + combattimento), testare 2-3 ore, poi aggiungere una mod alla volta. Fare backup dei salvataggi prima di ogni aggiunta.
 
+## Configurazione dell'utente
+- Comprerà il DLC War Sails. Store: Steam. Scheda video: RTX 4080 Super.
+- Raccomandazione: ROT 8.1.2 su Bannerlord 1.4.8 (ramo normale di Steam), passare a 8.2 quando le sub-mod saranno aggiornate. In attesa di conferma dell'utente.
+
 ## Da chiarire con l'utente
-- Possiede il DLC War Sails?
-- Store (Steam/Epic/Xbox), scheda video e processore.
-- Percorso di installazione di Bannerlord.
+- Processore e percorso di installazione (SSD?).
