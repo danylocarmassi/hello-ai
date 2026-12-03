@@ -107,7 +107,19 @@ Con **And Now My Watch Begins**:
 - *(Facoltativa)* **Altofuoco (Pyromancers Guild):** nelle segrete della Fortezza Rossa Lord Harys vende vasi di altofuoco e soldati addestrati a usarli. Servono una casata di livello 4 e circa 55.000 oro a soldato. È devastante.
 - **Grafica:** ReShade con preset cinematografico e DLSS/DLAA nativo.
 
-## 12. Cosa resta come prima
+## 12. Daenerys, draghi e Immacolati (mod facoltative)
+- **Giocare come Daenerys:** con **The Original Player Switcher** premi Fine sulla mappa e prendi il controllo di qualsiasi eroe. Daenerys però parte dal punto in cui la mette ROT, probabilmente già con draghi ed esercito (da verificare in gioco), non da zero.
+- **Partire da zero:** con **ROT Start** crei un personaggio con lo scenario di Valyria o con un legame di sangue con una casata esistente.
+- **Crescere un drago** con **ROT Dragon Hatching**:
+  - mandi dei custodi in spedizione nella Vecchia Valyria a cercare uova; possono tornare a mani vuote, morire o portare il Morbo Grigio;
+  - costruisci una tana in una città tua e assumi i custodi;
+  - l'uovo si schiude, il piccolo cresce nella tana, il giovane drago si cavalca a terra, l'adulto vola;
+  - in battaglia gli dai ordini: attacca, segui, torna;
+  - puoi provare a domare il drago di un lord catturato (25% di probabilità);
+  - anche alcune casate valyriane dell'IA allevano draghi.
+- **Immacolati:** in ROT si possono reclutare (esistono guide video su come fare); il patto di Astapor con il "trucco" del drago della saga non è scriptato.
+
+## 13. Cosa resta come prima
 - Il ciclo di base è sempre quello di Bannerlord: reclutare, combattere, assediare, gestire feudi. Le mod lo arricchiscono, non lo sostituiscono.
 - **I testi delle mod saranno in inglese** finché non facciamo la traduzione, l'ultimo passo del progetto.
 - Con tante mod qualche bug ci sarà. Per questo si testa una fase alla volta prima della campagna vera.

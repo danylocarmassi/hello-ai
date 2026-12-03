@@ -31,6 +31,8 @@ Link Nexus: `https://www.nexusmods.com/mountandblade2bannerlord/mods/<ID>?tab=fi
 | Historical Gender Inequality | 7411 | 3.4.1 | Facoltativa (fedeltà ai libri). Compilata su 1.4.6: testare |
 | New Villages for ROT | 7355 | 1.1.2 | Solo scene: rischio basso, si può togliere quando si vuole |
 | Great Houses | 13129 | 1.0.0 | Da provare per ultima: nessuna dichiarazione su ALOIAF. Testata su 1.4.7 |
+| ROT Dragon Hatching | 13976 | 1.20.12 | Facoltativa: far schiudere e crescere draghi. Stesso autore di ROT Start; versione di Bannerlord non dichiarata (uscita prima di ROT 8.2, quindi probabilmente 1.4.8/ROT 8.1: dedotto). Beta pubblica: backup dei salvataggi. Richiede MCM, Harmony e il modulo ROT-Dragon |
+| The Original Player Switcher | 2304 | **1.17.0** "Compiled with Bannerlord v1.4.8" (Old files) | Facoltativa: con il tasto Fine sulla mappa controlli qualsiasi eroe, per esempio Daenerys. ALOIAF è compatibile con i "character switcher" |
 
 ## Fase 3 — Spettacolo (grafica, audio, mare)
 | Mod | ID | Versione | Note |
