@@ -20,10 +20,12 @@ Decisione di stile (da confermare con l'utente): **stesse meccaniche, ma vestite
 |---|---|---|---|---|
 | ForgeMaster | 12928 | Sì: "v1.8.1 - Game v1.4.8" | Forgia di armature, scudi, archi, balestre, frecce, stendardi, anche oggetti di altre mod; qualità magistrale e leggendaria; fusione delle armature | La candidata principale per la forgia |
 | Retinues | 8847 | Sì: v1.4.14.34 (Old files, "for Bannerlord v1.4 and v1.5") | Truppe personalizzate del clan e del regno: sblocchi l'equipaggiamento in battaglia, lo assegni, promuovi la scorta, dottrine con bonus | Il registro delle modifiche cita le "Household Troops" di ROT. La candidata per l'esercito |
-| Master Smith | 11682 | File 1.3.0 "1.3.x, 1.4.x" (Old files) | Migliora l'equipaggiamento che hai dai fabbri esperti delle città | È proprio l'idea "porti materiali e sale di livello", ma cerca i fabbri nelle "9 città del gioco" base: con ROT potrebbe non trovarli. Da provare |
-| Smithing Essentials | 14782 | No: per 1.5.7, "most likely compatible with 1.4.8 but not tested" | Armature e archi forgiabili, ricette da studiare, qualità "Mitica", modulo aggiuntivo per Retinues | Più ricca ma non provata su 1.4.8: tenerla per il passaggio a ROT 8.2 |
+| Master Smith | 11682 | Sì: file 1.3.0 "1.3.x, 1.4.x" (Old files) | Porti l'equipaggiamento dal Maestro Fabbro (CTRL+H dal fabbro) e lo fai salire a buono, magistrale o leggendario; prezzi settimanali, giorni di lavoro, ordine urgente, consegna automatica | La pagina dichiara: compatibile con **Realm of Thrones** disattivando "Use Specific Smith Cities" nelle impostazioni (MCM), così i maestri fabbri compaiono in tutte le città. Incompatibile con Enlistment (non in lista). Non serve adattarla |
+| Smithing Essentials | 14782 | No: v4.2.0 per 1.5.7, "most likely compatible with 1.4.8 but not tested" | Armature, archi, scudi forgiabili, ricette da imparare smontando oggetti, qualità Mitica, legame con le abilità, modulo per Retinues | L'autore avverte possibili conflitti con overhaul/conversioni totali (ROT) e con mod che cambiano le statistiche degli oggetti (forse RBM). Adattarla noi: NO senza permesso (modifiche, modifiche con IA e versioni parallele richiedono il suo consenso). Strade: provarla così com'è su un salvataggio di prova, chiedere all'autore, oppure aspettare il passaggio a ROT 8.2 |
 
-Regola: **una sola mod di forgia** alla volta, perché si sovrappongono. Proposta da provare: ForgeMaster + Retinues.
+Regola: **una sola mod di forgia** alla volta (ForgeMaster OPPURE Smithing Essentials), perché si sovrappongono. Master Smith invece non forgia: migliora gli oggetti che hai, quindi può stare insieme a una delle due (da verificare in prova).
+
+Scelta dell'utente (3/12/2026): ok la proposta. Combinazione da provare: **Master Smith + Retinues + ForgeMaster**. Se Smithing Essentials funziona su 1.4.8 con ROT in un salvataggio di prova, sostituisce ForgeMaster.
 
 ## Il nostro sistema (modulo "ROT Personale")
 
