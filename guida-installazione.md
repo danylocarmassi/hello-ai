@@ -21,10 +21,13 @@ Link Nexus: `https://www.nexusmods.com/mountandblade2bannerlord/mods/<ID>?tab=fi
 | RBM | 791 | **4.5.4** "for BL 1.4.8" + **RBM WS 1.2.8** (Old files) | |
 | Xorberax's Legacy | 3462 | 1.0.8.8 "For V1.4.8" | Mosse finali |
 | Dismemberment Plus | 2190 | 2.0.8.8 "for v1.4.8" | |
+| RoT Elephant Crash Fix | 12897 | file per 1.4.8 + ROT 8.1.2 | Corregge il crash nelle battaglie con gli elefanti (Compagnia Dorata). Richiede Harmony. Subito dopo ROT-Core. Non scrive nei salvataggi |
+| Crash Doctor | 11132 | **2.2.0.4** "1.4.x" | Quando il gioco va in crash indica la mod probabilmente colpevole (sostituisce BetterExceptionWindow). In FONDO all'ordine di caricamento |
 
 ## Fase 2 — Trama e saga (una alla volta, sempre in campagna di prova)
 | Mod | ID | Versione | Note |
 |---|---|---|---|
+| Consequences of Crime | 12148 | 1.8.0 "1.4.X" | Crimini con testimoni, guardie, taglie, cacciatori di taglie, prigione giocabile, evasioni. Compatibile con ALOIAF (ne legge il rango) e con And Now My Watch Begins ("la Barriera invece della forca"). Richiede MCM e Harmony. Dopo ALOIAF e And Now My Watch Begins |
 | Blood Debts & Faceless Men | 13340 | 1.0.1 | Fatta su una ROT "8.1.8" (probabile build Patreon): verificare sulla 8.1.2 pubblica |
 | And Now My Watch Begins | 11899 | 1.0.1 | Stesso autore di ALOIAF, consigliata da lui |
 | ROT Start | 14092 | file **"for BL 1.4.8"** (v5) | NON quello "BL1.5.7 ROT8.2" |
@@ -52,7 +55,11 @@ Link Nexus: `https://www.nexusmods.com/mountandblade2bannerlord/mods/<ID>?tab=fi
 | ReShade | reshade.me | ultima | Preset cinematografico da scegliere a parte |
 
 ## Escluse (per ora)
-- **BetterExceptionWindow**: esiste solo per 1.3 e 1.5.7, non per 1.4.8. Usare il report di ButterLib.
+- **BetterExceptionWindow**: esiste solo per 1.3 e 1.5.7, non per 1.4.8. Al suo posto: Crash Doctor.
+- **AI Influence** (9711): dialoghi generati da un'intelligenza artificiale esterna (servizio remoto o modello locale che occupa memoria video). La patch per ROT esiste solo per 1.5.7 / ROT 8.2. Da rivalutare alla fine.
+- **Diplomacy** (832): ha un file per 1.4.8, ma rischia di disturbare le guerre di trama di ROT. Rimandata.
+- **Distinguished Service** (nessun file 1.4.8, ultimo file messo in quarantena da Nexus), **Detailed Character Creation** (nessun file 1.4.8), **Realistic Bannerlord** (nessun file 1.4.8): scartate.
+- **Improved Garrisons** (688, file 4.3.0.3 per 1.4.8 negli Old files): facoltativa da aggiungere a metà partita, quando si hanno feudi. Problema noto con ROT sul modello "Fanteria" (errore per riferimenti rotti negli XML di ROT): se dà errore, usare solo le altre funzioni.
 - **Realistic Weather**: per 1.4.x restano solo file archiviati, non più supportati.
 - **Hybrid Blocking**: file del 2022, nessuna versione dichiarata.
 - **Daenerys Face**: non è un modulo, è un testo da applicare con Character Reload.
@@ -66,11 +73,12 @@ Link Nexus: `https://www.nexusmods.com/mountandblade2bannerlord/mods/<ID>?tab=fi
 1. Harmony, ButterLib, UIExtenderEx, MCM
 2. Native, SandBoxCore, Sandbox, CustomBattle, NavalDLC (War Sails)
 3. RBM, RBM WS
-4. ROT-Core, ROT-Content, ROT_Map (e gli altri moduli ROT nell'ordine indicato dalla ROT)
+4. ROT-Core, RoT Elephant Crash Fix, ROT-Content, ROT_Map (e gli altri moduli ROT nell'ordine indicato dalla ROT)
 5. A Life of Ice and Fire, Blood Debts, And Now My Watch Begins, ROT Start, Historical Gender Inequality, Great Houses, New Villages
 6. Battle Atmosphere, Realistic Combat Sounds, Banner Fix, Raise Your Banner, Raise Your Torch, Raise Your Patch Wights, Perfect Fire Arrows, Immersive Battlefields, Xorberax's Legacy, Dismemberment Plus, Pyromancers Guild
 7. RTS Camera Universal
-8. Fleets of Westeros (ultima)
+8. Fleets of Westeros
+9. Crash Doctor (ultimissima)
 
 Da ricontrollare: la posizione di RBM rispetto a ROT (seguire la pagina di RBM e di ROT). New Villages e Westeros Houses hanno l'ordine solo in un'immagine sulla loro pagina: guardarla.
 
@@ -100,6 +108,7 @@ Obiettivo: massimo realismo. Ogni punto va provato PRIMA di iniziare la campagna
 - [ ] Matrimonio e nascita dei figli funzionano con tutte le mod attive.
 
 **Altre verifiche**
-- [ ] Blood Debts e Dynasty & Succession sono fatte per una ROT "8.1.8" non pubblica: controllare che funzionino sulla 8.1.2.
+- [ ] Blood Debts e Dynasty & Succession citano una ROT "8.1.8". La patch degli elefanti dice "ROT 8.1.2 (ROT-Core v8.1.8)": probabilmente 8.1.8 è il numero interno di ROT-Core nella 8.1.2 pubblica (dedotto). Controllare la versione di ROT-Core nel launcher.
+- [ ] Lingue: controllare se in `Modules/ROT-*/ModuleData/Languages` esiste una cartella o un file italiano.
 - [ ] Draghi: spedizione in Valyria, costruzione della tana in una città, schiusa dell'uovo, poi salvare e ricaricare (il drago non deve sparire).
 - [ ] Salvare e ricaricare dopo ogni mod aggiunta, e dopo almeno una battaglia, una città e un torneo.

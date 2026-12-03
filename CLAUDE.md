@@ -40,6 +40,8 @@ ROT 8.2 è appena uscita: molte sub-mod sono state fatte per ROT 8.0/8.1 (Banner
 - Installare gioco e mod su SSD; estrarre con 7-Zip; sbloccare i .dll (in PowerShell: `Get-ChildItem -Recurse *.dll | Unblock-File` nella cartella Modules).
 - Ordine di caricamento: librerie in cima, moduli base al centro, moduli ROT in fondo; per le sub-mod seguire l'ordine indicato sulla pagina di ciascuna.
 - Grafica: DLSS nativo presente; ReShade per look cinematografico; ombre solo statiche per guadagnare FPS. "DLSS 5 For Bannerlord" (Nexus 13022, verificato 3/12/2026): è un ponte ReShade non ufficiale (basato su github.com/NIGos/dlss5-bridge, MIT), costa circa il 50% degli FPS, in 4K serve almeno una 4080. NVIDIA rilascia ufficialmente DLSS 5 solo per RTX 50: per RTX 40 non c'è ancora una data. La mod per RTX 40 richiede una "patch" scaricata da un commento YouTube (fonte non verificabile, rischio sicurezza). Decisione: rimandare a quando NVIDIA rilascia DLSS 5 ufficiale per RTX 40, e comunque solo alla fine, a lista mod stabile.
+- Traduzioni esistenti (verificato 3/12/2026): "Realm of Thrones - Traduzione italiana" (Nexus 5664) è la v4.0 del 2023 per ROT 4.x, obsoleta (utile al massimo come glossario). Nessuna traduzione italiana per ALOIAF e le altre sub-mod. Da controllare se ROT 8.1.2 ha già un file italiano in ModuleData/Languages.
+- Il 3/12/2026 la pagina Nexus di ROT (2907) era "in revisione dei moderatori": scaricare ROT da ModDB.
 - Italiano: il gioco base è già in italiano. Per le mod, tradurre i file XML in ModuleData/Languages con uno script, proteggendo i segnaposto tra graffe (es. {PLAYER.NAME}) e facendo backup. Da fare alla fine, quando la lista mod è stabile.
 
 ## Metodo di lavoro
