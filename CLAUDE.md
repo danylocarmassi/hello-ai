@@ -47,6 +47,14 @@ ROT 8.2 è appena uscita: molte sub-mod sono state fatte per ROT 8.0/8.1 (Banner
 ## Metodo di lavoro
 Partire da un nucleo piccolo (ROT + librerie + una mod politica + combattimento), testare 2-3 ore, poi aggiungere una mod alla volta. Fare backup dei salvataggi prima di ogni aggiunta.
 
+## Idee per mod e patch fatte da noi (dopo l'installazione)
+In ordine di priorità. Sempre come moduli SEPARATI: non modificare né ridistribuire i file di altri autori (molti lo vietano, alcuni vietano esplicitamente le modifiche fatte con l'AI). Solo per uso personale.
+1. Traduzione italiana di tutte le mod (XML in ModuleData/Languages), con glossario dei nomi delle edizioni italiane della saga e segnaposto {...} protetti.
+2. Piccola mod C# (Harmony) per la reggenza del giocatore con erede minorenne su 1.4.8 + ROT 8.1.2, se A Life of Ice and Fire non lo fa già (da verificare in prova).
+3. Patch XML per Improved Garrisons (riferimenti rotti al modello "Fanteria" con ROT), se la si vuole usare.
+4. Più avanti: fidanzamenti e doti in stile Westeros.
+Servono le DLL del gioco (cartella bin di Bannerlord 1.4.8) per compilare, e i test li fa l'utente sul suo PC (log di Crash Doctor). Più comodo con Remote Control dell'app desktop di Claude sulla cartella di Bannerlord.
+
 ## Stato dei lavori
 - 3/12/2026 sera: comprata la Seafarer Edition (Bannerlord + War Sails, 64 €). Download di Bannerlord (ramo v1.4.8) e di ROT 8.1.2 lasciati andare di notte. Cartella download: D:\Bannerlord-Mod\Download (o altra lettera SSD).
 - Prossimo passo: 1.4 della guida (verificare "v1.4.8" in basso nel launcher e War Sails tra i moduli), poi Passo 2 (librerie + ROT).
