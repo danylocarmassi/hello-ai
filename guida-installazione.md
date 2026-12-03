@@ -89,6 +89,10 @@ Obiettivo: massimo realismo. Ogni punto va provato PRIMA di iniziare la campagna
 - [ ] Come provarlo senza aspettare anni: in una partita di prova, fare un figlio e poi far morire il personaggio. Ad esempio in battaglia con la morte attiva, oppure con la console dei comandi se disponibile. Usare un salvataggio usa e getta.
 
 **Famiglia**
+- [ ] Erede femmina: se restano solo figlie, con A Life of Ice and Fire eredita la primogenita legittima (dopo i maschi). Verificare che si possa giocare con lei.
+- [ ] Matrimonio della figlia CAPOFAMIGLIA: nel gioco base il coniuge di un capo clan entra nel clan del capo, quindi marito e figli dovrebbero restare nella casata. Verificare con tutte le mod attive.
+- [ ] Matrimonio di una figlia NON capofamiglia (quando sei ancora vivo): nel gioco base di solito lei passa al clan del marito e la casata la perde. Verificare prima di combinare matrimoni.
+- [ ] Historical Gender Inequality (se installata): in MCM attivare l'eccezione per le donne capo clan ("clan leader override"), altrimenti una figlia erede viene mandata a casa e non può guidare eserciti. Le donne incinte vengono SEMPRE mandate a casa: verificare cosa succede se è il personaggio del giocatore.
 - [ ] ROT Start: creare una famiglia di partenza con almeno un fratello o una sorella adulti, come "assicurazione".
 - [ ] Matrimonio e nascita dei figli funzionano con tutte le mod attive.
 
