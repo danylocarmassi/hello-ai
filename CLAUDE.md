@@ -53,6 +53,7 @@ In ordine di priorità. Sempre come moduli SEPARATI: non modificare né ridistri
 2. Piccola mod C# (Harmony) per la reggenza del giocatore con erede minorenne su 1.4.8 + ROT 8.1.2, se A Life of Ice and Fire non lo fa già (da verificare in prova).
 3. Patch XML per Improved Garrisons (riferimenti rotti al modello "Fanteria" con ROT), se la si vuole usare.
 4. Più avanti: fidanzamenti e doti in stile Westeros.
+Obiettivo a lungo termine dell'utente: una sua "versione 2.0" personale del gioco. Approccio: UN modulo nostro (es. "ROT Personale"), caricato per ultimo, che raccoglie traduzioni, override XML e patch C#/Harmony; sorgenti versionati in questo repository. Cosa si può cambiare: dati XML (truppe, equipaggiamento, personaggi, casate, regni, insediamenti, dialoghi, testi), logica di gioco via C#/Harmony (IA, economia, successione, battaglie, campagna), interfaccia (Gauntlet). Possibile ma lavoro manuale dell'utente con il Modding Kit ufficiale: scene e mappe; modelli 3D/texture/animazioni richiedono strumenti grafici. NON modificabile: il motore (rendering, fisica, rete), che è chiuso. Volti: codici BodyProperties nell'XML, presi dall'editor del gioco.
 Servono le DLL del gioco (cartella bin di Bannerlord 1.4.8) per compilare, e i test li fa l'utente sul suo PC (log di Crash Doctor). Più comodo con Remote Control dell'app desktop di Claude sulla cartella di Bannerlord.
 
 ## Stato dei lavori
