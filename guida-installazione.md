@@ -73,3 +73,26 @@ Da ricontrollare: la posizione di RBM rispetto a ROT (seguire la pagina di RBM e
 
 ## Regola d'oro
 ALOIAF, Blood Debts, And Now My Watch Begins, ROT Start e Dynasty & Succession consigliano o richiedono una **nuova campagna**. Quindi: provare tutto con campagne di prova, e iniziare la campagna "vera" solo quando la lista è definitiva. Dopo, aggiungere solo mod che si possono togliere (audio, scene, Fleets of Westeros).
+
+## Cose da verificare nella campagna di prova
+Obiettivo: massimo realismo. Ogni punto va provato PRIMA di iniziare la campagna vera.
+
+**Impostazioni di partenza (realismo massimo)**
+- [ ] All'avvio della campagna: morte in battaglia ATTIVA per il giocatore.
+- [ ] Opzioni di A Life of Ice and Fire in MCM: tutti i sistemi attivi (rango, pedaggi, successione, Banca di Ferro).
+- [ ] Opzioni di ROT Dragon Hatching in MCM: tempi di cova e crescita lunghi, limite basso di draghi per l'IA.
+
+**Successione ed eredi (priorità)**
+- [ ] Con A Life of Ice and Fire, quando muore il personaggio del giocatore, la scelta dell'erede segue le leggi di Westeros (primogenito legittimo, bastardi esclusi)? Oppure resta la scelta libera tra gli adulti del gioco base?
+- [ ] Se l'erede legittimo è MINORENNE: la partita continua (con un reggente) o finisce come nel gioco base? Nel gioco base finisce se in famiglia non c'è nessun adulto.
+- [ ] Se finisce: valutare la mod che aggiunge la reggenza giocabile (in verifica: Bellum Civile + patch per ROT, oppure Chancellery).
+- [ ] Come provarlo senza aspettare anni: in una partita di prova, fare un figlio e poi far morire il personaggio. Ad esempio in battaglia con la morte attiva, oppure con la console dei comandi se disponibile. Usare un salvataggio usa e getta.
+
+**Famiglia**
+- [ ] ROT Start: creare una famiglia di partenza con almeno un fratello o una sorella adulti, come "assicurazione".
+- [ ] Matrimonio e nascita dei figli funzionano con tutte le mod attive.
+
+**Altre verifiche**
+- [ ] Blood Debts e Dynasty & Succession sono fatte per una ROT "8.1.8" non pubblica: controllare che funzionino sulla 8.1.2.
+- [ ] Draghi: spedizione in Valyria, costruzione della tana in una città, schiusa dell'uovo, poi salvare e ricaricare (il drago non deve sparire).
+- [ ] Salvare e ricaricare dopo ogni mod aggiunta, e dopo almeno una battaglia, una città e un torneo.
