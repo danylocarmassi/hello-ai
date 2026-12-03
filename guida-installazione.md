@@ -1,0 +1,73 @@
+# Guida di installazione: ROT 8.1.2 su Bannerlord 1.4.8 (verificata su Nexus il 3/12/2026)
+
+Link Nexus: `https://www.nexusmods.com/mountandblade2bannerlord/mods/<ID>?tab=files`
+**Attenzione:** per molte mod il file per 1.4.x NON è quello principale, ma sta in fondo alla pagina in **"Old files"**. Prendere SEMPRE la versione indicata qui, non l'ultima: le ultime sono per 1.5.7 e manderebbero in crash il gioco.
+
+## Fase 0 — Preparazione
+1. Aggiornare il BIOS (microcodice Intel 0x12B o successivo) per il 14900K.
+2. Steam: installare Bannerlord su SSD, Proprietà → Beta = **Nessuna** (versione 1.4.8). Disattivare gli aggiornamenti automatici di Bannerlord (Proprietà → Aggiornamenti → "Aggiorna solo all'avvio"), così un aggiornamento non rompe le mod.
+3. Installare War Sails e avviare il gioco una volta senza mod.
+4. Account Nexus gratuito. Installazione manuale: estrarre con 7-Zip in `...\Mount & Blade II Bannerlord\Modules\`. Alla fine sbloccare le dll (PowerShell nella cartella Modules): `Get-ChildItem -Recurse *.dll | Unblock-File`
+
+## Fase 1 — Nucleo (testare 2-3 ore in una campagna di PROVA)
+| Mod | ID | Versione da scaricare | Note |
+|---|---|---|---|
+| Harmony | 2006 | 2.4.2.248 | Primo in assoluto nell'ordine |
+| ButterLib | 2018 | 2.12.0 | Ha anche un report dei crash (sostituisce BetterExceptionWindow) |
+| UIExtenderEx | 2102 | 3.0.3 | |
+| Mod Configuration Menu (MCM) | 612 | 5.13.1 | |
+| Realm of Thrones | ModDB | **8.1.2** | Su Nexus (2907) è negli Old files; ModDB: https://www.moddb.com/mods/realm-of-thrones/downloads/rot-812-for-bannerlord-warsails-148 |
+| A Life of Ice and Fire | 12373 | 1.0.0 | Base politica e di trama. Sotto ROT. Tutto disattivabile da MCM. |
+| RBM | 791 | **4.5.4** "for BL 1.4.8" + **RBM WS 1.2.8** (Old files) | |
+| Xorberax's Legacy | 3462 | 1.0.8.8 "For V1.4.8" | Mosse finali |
+| Dismemberment Plus | 2190 | 2.0.8.8 "for v1.4.8" | |
+
+## Fase 2 — Trama e saga (una alla volta, sempre in campagna di prova)
+| Mod | ID | Versione | Note |
+|---|---|---|---|
+| Blood Debts & Faceless Men | 13340 | 1.0.1 | Fatta su una ROT "8.1.8" (probabile build Patreon): verificare sulla 8.1.2 pubblica |
+| And Now My Watch Begins | 11899 | 1.0.1 | Stesso autore di ALOIAF, consigliata da lui |
+| ROT Start | 14092 | file **"for BL 1.4.8"** (v5) | NON quello "BL1.5.7 ROT8.2" |
+| Historical Gender Inequality | 7411 | 3.4.1 | Facoltativa (fedeltà ai libri). Compilata su 1.4.6: testare |
+| New Villages for ROT | 7355 | 1.1.2 | Solo scene: rischio basso, si può togliere quando si vuole |
+| Great Houses | 13129 | 1.0.0 | Da provare per ultima: nessuna dichiarazione su ALOIAF. Testata su 1.4.7 |
+
+## Fase 3 — Spettacolo (grafica, audio, mare)
+| Mod | ID | Versione | Note |
+|---|---|---|---|
+| Battle Atmosphere for ROT | 13192 | 1.5.0 | Voci per fazione. Si può togliere quando si vuole |
+| Realistic Combat Sounds | 3765 | **3.9.10** "1.3 e 1.4 – WS" (Old files) | Suoni dei colpi |
+| Raise Your Banner | 3253 | **17.0.8** (v1.4.x, Old files) | Richiede **Banner Fix** (4600): cercare la versione per 1.4.x |
+| Raise Your Torch | 3289 | **7.3.6** (v1.4.x, Old files) | |
+| Raise Your Patch ROT-Wights | 12546 | entrambi i file (Banner e Torch) | Gli Estranei non portano torce/stendardi |
+| Perfect Fire Arrows | 3303 | **6.8.1** (v1.4.x, Old files) | |
+| Immersive Battlefields | 4633 | **3.6.2** (v1.4.x, Old files) | |
+| RTS Camera Universal | 11643 | 1.1.2.15 | In fondo all'ordine |
+| Fleets of Westeros | 13815 | 1.1 "for 1.4.X" | Richiede War Sails. Ultima dell'ordine. Aggiungibile anche a campagna in corso |
+| Pyromancers Guild | 12544 | v1 | Facoltativa: altofuoco molto potente |
+| ReShade | reshade.me | ultima | Preset cinematografico da scegliere a parte |
+
+## Escluse (per ora)
+- **BetterExceptionWindow**: esiste solo per 1.3 e 1.5.7, non per 1.4.8. Usare il report di ButterLib.
+- **Realistic Weather**: per 1.4.x restano solo file archiviati, non più supportati.
+- **Hybrid Blocking**: file del 2022, nessuna versione dichiarata.
+- **Daenerys Face**: non è un modulo, è un testo da applicare con Character Reload.
+- **Small Council, Dynasty & Succession**: si sovrappongono ad A Life of Ice and Fire (concilio, successione). Dynasty & Succession richiede anche una nuova partita.
+- **Family Lineage**: prima si chiamava "Families Expanded"; ALOIAF dice di poter essere incompatibile con "Family expanded". Da provare solo dopo, con cautela.
+- **Westeros Houses**: nessuna versione dichiarata, file di maggio 2026 (era ROT 8.0). Da provare solo dopo.
+- World State, Bellum Civile, A Clash of Kings: overhaul pesanti.
+
+## Ordine di caricamento (bozza)
+1. Harmony, ButterLib, UIExtenderEx, MCM
+2. Native, SandBoxCore, Sandbox, CustomBattle, NavalDLC (War Sails)
+3. RBM, RBM WS
+4. ROT-Core, ROT-Content, ROT_Map (e gli altri moduli ROT nell'ordine indicato dalla ROT)
+5. A Life of Ice and Fire, Blood Debts, And Now My Watch Begins, ROT Start, Historical Gender Inequality, Great Houses, New Villages
+6. Battle Atmosphere, Realistic Combat Sounds, Banner Fix, Raise Your Banner, Raise Your Torch, Raise Your Patch Wights, Perfect Fire Arrows, Immersive Battlefields, Xorberax's Legacy, Dismemberment Plus, Pyromancers Guild
+7. RTS Camera Universal
+8. Fleets of Westeros (ultima)
+
+Da ricontrollare: la posizione di RBM rispetto a ROT (seguire la pagina di RBM e di ROT). New Villages e Westeros Houses hanno l'ordine solo in un'immagine sulla loro pagina: guardarla.
+
+## Regola d'oro
+ALOIAF, Blood Debts, And Now My Watch Begins, ROT Start e Dynasty & Succession consigliano o richiedono una **nuova campagna**. Quindi: provare tutto con campagne di prova, e iniziare la campagna "vera" solo quando la lista è definitiva. Dopo, aggiungere solo mod che si possono togliere (audio, scene, Fleets of Westeros).
