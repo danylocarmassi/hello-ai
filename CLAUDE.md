@@ -39,7 +39,7 @@ ROT 8.2 è appena uscita: molte sub-mod sono state fatte per ROT 8.0/8.1 (Banner
 ## Note tecniche
 - Installare gioco e mod su SSD; estrarre con 7-Zip; sbloccare i .dll (in PowerShell: `Get-ChildItem -Recurse *.dll | Unblock-File` nella cartella Modules).
 - Ordine di caricamento: librerie in cima, moduli base al centro, moduli ROT in fondo; per le sub-mod seguire l'ordine indicato sulla pagina di ciascuna.
-- Grafica: DLSS nativo presente; ReShade per look cinematografico; ombre solo statiche per guadagnare FPS. "DLSS 5 For Bannerlord" non verificato: diffidare.
+- Grafica: DLSS nativo presente; ReShade per look cinematografico; ombre solo statiche per guadagnare FPS. "DLSS 5 For Bannerlord" (Nexus 13022, verificato 3/12/2026): è un ponte ReShade non ufficiale (basato su github.com/NIGos/dlss5-bridge, MIT), costa circa il 50% degli FPS, in 4K serve almeno una 4080. NVIDIA rilascia ufficialmente DLSS 5 solo per RTX 50: per RTX 40 non c'è ancora una data. La mod per RTX 40 richiede una "patch" scaricata da un commento YouTube (fonte non verificabile, rischio sicurezza). Decisione: rimandare a quando NVIDIA rilascia DLSS 5 ufficiale per RTX 40, e comunque solo alla fine, a lista mod stabile.
 - Italiano: il gioco base è già in italiano. Per le mod, tradurre i file XML in ModuleData/Languages con uno script, proteggendo i segnaposto tra graffe (es. {PLAYER.NAME}) e facendo backup. Da fare alla fine, quando la lista mod è stabile.
 
 ## Metodo di lavoro
