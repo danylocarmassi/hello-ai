@@ -20,10 +20,11 @@ ROT 8.2 è appena uscita: molte sub-mod sono state fatte per ROT 8.0/8.1 (Banner
 ## Mod candidate (da verificare una per una su Nexus: esistenza e compatibilità)
 - Librerie obbligatorie: Harmony, ButterLib, UIExtenderEx, Mod Configuration Menu (MCM).
 - Politica (sceglierne UNA base, si sovrappongono): Diplomacy / Small Council + Great Houses / A Life of Ice and Fire / Dramalord.
-- Lore: Blood, Deaths and Faceless Men; And Now My Watch Begins; Fleet of Westeros; Realm of Thrones Start; Families Expanded; Westeros Houses & New Villages.
+- Lore: Blood Debts & Faceless Men; And Now My Watch Begins; Fleets of Westeros; ROT Start; Family Lineage; Dynasty & Succession; Westeros Houses; New Villages for ROT; Pyromancers Guild.
 - Combattimento: Realistic Battle Mod (RBM), Battle Atmosphere for ROT, Xorberax's Legacy, Dismemberment Plus, Distinguished Service.
 - Overhaul pesanti da evitare per ora: A Clash of Kings (Banner Kings + ROT), Bellum Civile.
-- Fonte principale delle sub-mod: video di Collier (https://youtu.be/06CSo-zonn4) e il documento Google linkato nella sua descrizione. Secondo video da analizzare: https://youtu.be/s6T_WEZiGds
+- Fonte principale delle sub-mod: video di Collier (https://youtu.be/06CSo-zonn4) e il documento Google linkato nella sua descrizione. Analisi completa con ID Nexus in `analisi-video-collier.md`. Il secondo video (https://youtu.be/s6T_WEZiGds) riguarda Bannerlord base, non ROT: utile solo per grafica, audio e combattimento.
+- Sovrapposizione: A Life of Ice and Fire contiene già maestri, concilio ristretto e successione, quindi si sovrappone a Small Council e Dynasty & Succession.
 
 ## Note tecniche
 - Installare gioco e mod su SSD; estrarre con 7-Zip; sbloccare i .dll (in PowerShell: `Get-ChildItem -Recurse *.dll | Unblock-File` nella cartella Modules).
