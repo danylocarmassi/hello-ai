@@ -31,6 +31,8 @@ Link Nexus: `https://www.nexusmods.com/mountandblade2bannerlord/mods/<ID>?tab=fi
 | Historical Gender Inequality | 7411 | 3.4.1 | Facoltativa (fedeltà ai libri). Compilata su 1.4.6: testare |
 | New Villages for ROT | 7355 | 1.1.2 | Solo scene: rischio basso, si può togliere quando si vuole |
 | Great Houses | 13129 | 1.0.0 | Da provare per ultima: nessuna dichiarazione su ALOIAF. Testata su 1.4.7 |
+| Houses And Heirs | 13050 | 1.0.1 (versione di riferimento: 1.4.8) | Matrimoni combinati per figli, fratelli e vassalli; si possono chiedere eredi alle coppie. Non tocca successione e bastardi (restano ad A Life of Ice and Fire). Supporta l'italiano. Richiede MCM. Con ROT "non pienamente verificata": provarla subito combinando il matrimonio di un figlio |
+| Bonds of Calradia | 13882 | 2.1.15 "For Bannerlord 1.4.8" | FACOLTATIVA, solo dopo aver provato Houses And Heirs: amanti, scandali, bastardi tra i nobili, faide e duelli per adulterio. Richiede Harmony e War Sails. Non testata su ROT: aggiungerla da sola, con backup |
 | ROT Dragon Hatching | 13976 | 1.20.12 | **Scelta dall'utente.** Far schiudere e crescere draghi. Stesso autore di ROT Start; versione di Bannerlord non dichiarata (uscita prima di ROT 8.2, quindi probabilmente 1.4.8/ROT 8.1: dedotto). Beta pubblica: backup dei salvataggi. Richiede MCM, Harmony e il modulo ROT-Dragon |
 | The Original Player Switcher | 2304 | **1.17.0** "Compiled with Bannerlord v1.4.8" (Old files) | Facoltativa: con il tasto Fine sulla mappa controlli qualsiasi eroe, per esempio Daenerys. ALOIAF è compatibile con i "character switcher" |
 
@@ -56,6 +58,7 @@ Link Nexus: `https://www.nexusmods.com/mountandblade2bannerlord/mods/<ID>?tab=fi
 - **Daenerys Face**: non è un modulo, è un testo da applicare con Character Reload.
 - **Small Council, Dynasty & Succession**: si sovrappongono ad A Life of Ice and Fire (concilio, successione). Dynasty & Succession richiede anche una nuova partita.
 - **Family Lineage**: prima si chiamava "Families Expanded"; ALOIAF dice di poter essere incompatibile con "Family expanded". Da provare solo dopo, con cautela.
+- **Marry Anyone, Dramalord**: vanno contro il realismo dei matrimoni combinati. **Romance Expanded** (dote, fidanzamento): bella idea ma ancora beta acerba, da rivalutare con ROT 8.2. **Arrange Marriage Rework**: fa le stesse cose di Houses And Heirs, non usarle insieme. **ROT Marriage Fix**: superata (era per ROT 6.2).
 - **Westeros Houses**: nessuna versione dichiarata, file di maggio 2026 (era ROT 8.0). Da provare solo dopo.
 - World State, Bellum Civile, A Clash of Kings: overhaul pesanti.
 
