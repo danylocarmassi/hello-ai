@@ -5,6 +5,13 @@ Rispondi sempre in italiano.
 ## Obiettivo
 Installare Mount & Blade II: Bannerlord con la mod Realm of Thrones (ROT) nella versione più aggiornata, più realistica e fedele possibile alla saga, con grafica migliorata e, alla fine, tutto tradotto in italiano.
 
+## Priorità dell'utente (in ordine)
+1. Fedeltà alla saga: ambientazioni, personaggi e casate uguali ai libri, eliminando ogni traccia di Calradia.
+2. Trama e successione sensate: eredità secondo le leggi di Westeros, faide, conseguenze. Deve sembrare di stare nella saga.
+3. Realismo e spettacolo: grafica, audio e combattimento devono far sembrare Bannerlord un altro gioco.
+4. Non noioso: varietà di cose da fare anche a metà partita, non solo guerra continua.
+Proposta di massima per pilastro in `piano-mod.md`.
+
 ## Fatti verificati (3 dicembre 2026, da ModDB)
 - Ultima versione: **ROT 8.2**, uscita il 30/11/2026, 13,43 GB, per **Bannerlord 1.5.7 + DLC War Sails**. Novità: metalupi, 4 missioni (fuga di Tyrion), assedi/arene Meereen, Pyke, Torri Gemelle, truppe Beesbury, Swann, Ashford, Corbray.
 - Versione precedente: ROT 8.1.2 per Bannerlord 1.4.8 + War Sails.
