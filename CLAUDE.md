@@ -46,8 +46,6 @@ ROT 8.2 è appena uscita: molte sub-mod sono state fatte per ROT 8.0/8.1 (Banner
 Partire da un nucleo piccolo (ROT + librerie + una mod politica + combattimento), testare 2-3 ore, poi aggiungere una mod alla volta. Fare backup dei salvataggi prima di ogni aggiunta.
 
 ## Configurazione dell'utente
-- Comprerà il DLC War Sails. Store: Steam. Scheda video: RTX 4080 Super.
-- Raccomandazione: ROT 8.1.2 su Bannerlord 1.4.8 (ramo normale di Steam), passare a 8.2 quando le sub-mod saranno aggiornate. In attesa di conferma dell'utente.
-
-## Da chiarire con l'utente
-- Processore e percorso di installazione (SSD?).
+- Comprerà il DLC War Sails. Store: Steam. Scheda video: RTX 4080 Super. Processore: Intel i9-14900K. Installazione su SSD.
+- SCELTA CONFERMATA: ROT 8.1.2 su Bannerlord 1.4.8 (ramo normale di Steam, nessuna beta). Passare a 8.2 solo più avanti, con nuova campagna, quando le sub-mod saranno aggiornate.
+- i9-14900K: consigliato aggiornare il BIOS della scheda madre (microcodice Intel 0x12B o successivo) per evitare l'instabilità nota dei 13ª/14ª gen, che causa crash scambiabili per crash delle mod.
