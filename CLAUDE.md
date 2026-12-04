@@ -66,7 +66,7 @@ Servono le DLL del gioco (cartella bin di Bannerlord 1.4.8) per compilare, e i t
 
 ## Stato dei lavori
 - 3/12/2026 sera: comprata la Seafarer Edition (Bannerlord + War Sails, 64 €). Download di Bannerlord (ramo v1.4.8) e di ROT 8.1.2 lasciati andare di notte. Cartella download: D:\Bannerlord-Mod\Download (o altra lettera SSD).
-- 4/12/2026: download finiti. Cartella reale: **C:\Bannerlord-Mod\Download** (disco C:, non D:). Contiene `ROT_8.1.2` (archivio .zip da circa 13,3 GB, scaricato alle 9:58) e una cartella `Mount & Blade II Bannerlord` (modificata alle 13:24): da verificare con Steam (Gestisci → Sfoglia file locali) se è davvero l'installazione usata da Steam, perché le mod vanno nella `Modules` di quella. Ancora da confermare: versione v1.4.8 nel launcher e War Sails tra i moduli. ROT da estrarre con 7-Zip, non con l'estrattore di Windows.
+- 4/12/2026: download finiti. Cartella reale: **C:\Bannerlord-Mod\Download** (disco C:, non D:). Contiene `ROT_8.1.2` (archivio .zip da circa 13,3 GB, scaricato alle 9:58) e una cartella `Mount & Blade II Bannerlord` (modificata alle 13:24): da verificare con Steam (Gestisci → Sfoglia file locali) se è davvero l'installazione usata da Steam, perché le mod vanno nella `Modules` di quella. CONFERMATO dal launcher (4/12): Bannerlord **v1.4.8.119303**, War Sails **v1.2.8.119303** attivo (combacia con RBM WS 1.2.8). Moduli ufficiali "Birth and Aging Options" e "Fast Mode" presenti ma spenti: lasciarli spenti. Ancora da sapere: percorso reale del gioco su Steam e spazio libero su C:. ROT da estrarre con 7-Zip, non con l'estrattore di Windows.
 - Prossimo passo: 1.4 della guida (verificare "v1.4.8" in basso nel launcher e War Sails tra i moduli), poi Passo 2 (librerie + ROT).
 
 ## Configurazione dell'utente
