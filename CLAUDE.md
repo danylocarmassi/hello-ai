@@ -2,6 +2,8 @@
 
 Rispondi sempre in italiano.
 
+**Nuova sessione? Leggi prima `RIPRESA-SESSIONE.md`**: riassunto compatto di tutto il progetto e del punto in cui siamo.
+
 ## Obiettivo
 Installare Mount & Blade II: Bannerlord con la mod Realm of Thrones (ROT) nella versione più aggiornata, più realistica e fedele possibile alla saga, con grafica migliorata e, alla fine, tutto tradotto in italiano.
 
